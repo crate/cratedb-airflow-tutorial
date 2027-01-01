@@ -13,7 +13,7 @@ setup(
     install_requires=["apache-airflow==3.4.0"],
     extras_require={
         "develop": [
-            "ruff==0.17.6",
+            "ruff==0.17.8",
         ],
         "testing": [
             "pytest==9.2.0",
