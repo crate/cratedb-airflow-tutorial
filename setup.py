@@ -10,7 +10,7 @@ setup(
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.14",
     ],
-    install_requires=["apache-airflow==3.4.0"],
+    install_requires=["apache-airflow==3.4.1"],
     extras_require={
         "develop": [
             "ruff==0.17.8",
